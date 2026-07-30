@@ -1,0 +1,21 @@
+DATA QUALITY SUMMARY
+
+1. Successfully loaded all 10 CSV datasets.
+
+2. Verified the dimensions of each dataset using .shape.
+
+3. Checked data types using .dtypes.
+
+4. Displayed the first five rows of each dataset using .head().
+
+5. No duplicate records were found in any dataset.
+
+6. Missing values were identified only in the
+   yoy_growth_pct column of 04_monthly_sip_inflows.csv
+   (12 missing values).
+
+7. Numeric columns are stored as int64 or float64,
+   and text columns are stored as string type.
+
+8. Overall, the datasets are clean and suitable for
+   further analysis.
